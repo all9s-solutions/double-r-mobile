@@ -1,0 +1,442 @@
+@media (max-width: 1100px) {
+  .brand {
+    min-width: 12rem;
+  }
+
+  .site-nav-shell .brand {
+    min-width: 9.5rem;
+    margin-top: 0;
+  }
+
+  .site-nav-shell .brand__mark {
+    width: 9.5rem;
+    height: 9.5rem;
+    flex-basis: 9.5rem;
+    transform: translateY(2.75rem);
+  }
+
+  .primary-nav {
+    gap: 0.85rem;
+    font-size: 0.84rem;
+  }
+
+  .nav-cta {
+    padding-inline: 0.85rem;
+  }
+}
+
+@media (max-width: 940px) {
+  .site-header {
+    height: 0;
+  }
+
+  .utility-bar {
+    display: none;
+  }
+
+  .site-header__inner {
+    min-height: 4.5rem;
+    max-height: 6rem;
+  }
+
+  .site-nav-shell .brand {
+    margin-top: 0;
+  }
+
+  .site-nav-shell .brand__mark {
+    width: 4rem;
+    height: 4rem;
+    flex-basis: 4rem;
+    transform: none;
+    box-shadow: none;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .primary-nav {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 4.5rem;
+    margin-top: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.75rem 1rem 1.25rem;
+    background: #fff;
+    border-top: 1px solid var(--color-line);
+    border-bottom: 1px solid var(--color-line);
+    box-shadow: var(--shadow-strong);
+  }
+
+  .primary-nav.is-open {
+    display: flex;
+  }
+
+  .primary-nav a {
+    padding: 0.95rem 0;
+  }
+
+  .nav-cta {
+    margin-top: 0.5rem;
+    text-align: center;
+  }
+
+  .hero {
+    min-height: 37rem;
+    background: linear-gradient(90deg, #202327 0%, #3d4248 48%, #9ca1a6 100%);
+  }
+
+  .hero__image {
+    background-position: right center;
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+
+  .hero__overlay {
+    background:
+      linear-gradient(90deg, rgba(14, 17, 20, 0.93) 0%, rgba(30, 34, 38, 0.78) 52%, rgba(96, 101, 106, 0.25) 100%),
+      linear-gradient(0deg, rgba(14, 17, 20, 0.62), rgba(14, 17, 20, 0.08));
+  }
+
+  .card-grid,
+  .service-ribbons,
+  .section-heading--split,
+  .feature-layout,
+  .service-detail__grid,
+  .two-column,
+  .contact-layout,
+  .cta-band__inner,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-certifications {
+    grid-template-columns: 1fr;
+  }
+
+  .service-detail__grid--reverse > div {
+    order: initial;
+  }
+
+  .service-ribbon + .service-ribbon {
+    border-top: 0;
+  }
+
+  .service-ribbon,
+  .service-ribbon:first-child,
+  .service-ribbon:last-child {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 1rem), 50% 100%, 0 calc(100% - 1rem));
+    padding-top: 5.6rem;
+  }
+
+  .trust-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    column-count: 2;
+  }
+
+  .project-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .truck-strip {
+    width: 100%;
+    margin-top: 1.5rem;
+    padding-top: 0;
+  }
+
+  .location-map {
+    justify-self: center;
+    margin-inline: auto;
+  }
+
+  .cta-band__inner .button-row {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .brand {
+    min-width: 0;
+  }
+
+  .site-nav-shell .brand {
+    min-width: 3.75rem;
+  }
+
+  .brand__mark {
+    width: 2.65rem;
+    height: 2.65rem;
+    flex-basis: 2.65rem;
+  }
+
+  .site-nav-shell .brand__mark {
+    width: 3.75rem;
+    height: 3.75rem;
+    flex-basis: 3.75rem;
+    transform: none;
+  }
+
+  .brand__sub {
+    font-size: 0.7rem;
+  }
+
+  h1 {
+    font-size: clamp(2.04rem, 11.2vw, 3.2rem);
+  }
+
+  h2 {
+    font-size: clamp(2rem, 10vw, 3rem);
+  }
+
+  .hero--home {
+    min-height: 43rem;
+    align-items: end;
+  }
+
+  .hero__image {
+    background-position: right top;
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+
+  .hero__overlay {
+    background:
+      linear-gradient(180deg, rgba(14, 17, 20, 0.18) 0%, rgba(24, 27, 30, 0.62) 36%, rgba(24, 27, 30, 0.94) 72%),
+      linear-gradient(90deg, rgba(31, 34, 38, 0.86), rgba(91, 96, 101, 0.24));
+  }
+
+  .hero-proof,
+  .list-grid,
+  .form-grid,
+  .trust-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-proof div {
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  .hero-proof div:last-child {
+    border-bottom: 0;
+  }
+
+  .button,
+  .nav-cta {
+    width: 100%;
+  }
+
+  .feature-panel {
+    min-height: 22rem;
+    padding: 1.5rem;
+  }
+
+  .gallery-grid {
+    column-count: 1;
+  }
+
+  .owner-profile {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 420px) {
+  .container,
+  .site-header__inner,
+  .utility-bar__inner,
+  .footer-grid {
+    width: min(100% - 1.25rem, var(--width-content));
+  }
+
+  .brand {
+    gap: 0.55rem;
+  }
+
+  .brand__name {
+    font-size: 0.95rem;
+  }
+
+  .hero--home {
+    min-height: 40rem;
+  }
+
+  .page-hero,
+  .section {
+    padding-block: 3.25rem;
+  }
+
+  .card,
+  .service-card,
+  .info-panel,
+  .form-card {
+    padding: 1.25rem;
+  }
+
+  .service-ribbon {
+    padding: 5.35rem 1.25rem 1.75rem;
+  }
+
+  .faq-item summary {
+    padding-inline: 1rem;
+  }
+
+  .faq-item p {
+    padding-inline: 1rem;
+  }
+}
+
+.hero--home,
+.hero--services,
+.hero--faq,
+.hero--gallery,
+.hero--about,
+.hero--contact {
+  background: linear-gradient(90deg, #1d2024 0%, #4f555b 34%, #663231 56%, #761a17 74%, #9c302a 100%);
+}
+
+.hero--home .hero__image {
+  background-image: url("../images/hero/field-welding-sparks-hero.png");
+  background-position: right center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+  mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+}
+
+.hero--services .hero__image {
+  background-image: url("../images/gallery/13-mobile-welding-rig-field.jpg");
+  background-position: right center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+  mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+}
+
+.hero--faq .hero__image {
+  background-image: url("../images/gallery/05-fabricated-triangle-bracket.jpg");
+  background-position: right center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+  mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+}
+
+.hero--gallery .hero__image {
+  background-image: url("../images/gallery/01-shop-welded-steel-frame.jpg");
+  background-position: right center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+  mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+}
+
+.hero--about .hero__image {
+  background-image: url("../images/about/09-mobile-rig-hauling-equipment.jpg");
+  background-position: right center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+  mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+}
+
+.hero--contact .hero__image {
+  background-image: url("../images/about/49-truck-window-logo.jpg");
+  background-position: right center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+  mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+}
+
+.hero--home .hero__overlay,
+.hero--services .hero__overlay,
+.hero--faq .hero__overlay,
+.hero--gallery .hero__overlay,
+.hero--about .hero__overlay,
+.hero--contact .hero__overlay {
+  background:
+    linear-gradient(90deg, rgba(18, 21, 24, 0.86) 0%, rgba(37, 41, 45, 0.68) 32%, rgba(88, 41, 40, 0.46) 50%, rgba(118, 26, 23, 0.28) 68%, rgba(118, 26, 23, 0) 100%),
+    linear-gradient(0deg, rgba(14, 17, 20, 0.18), rgba(14, 17, 20, 0));
+}
+
+@media (max-width: 940px) {
+  .hero--home,
+  .hero--services,
+  .hero--faq,
+  .hero--gallery,
+  .hero--about,
+  .hero--contact {
+    background: linear-gradient(90deg, #202327 0%, #4f555b 36%, #663231 56%, #761a17 74%, #96312b 100%);
+  }
+
+  .hero--home .hero__image,
+  .hero--services .hero__image,
+  .hero--faq .hero__image,
+  .hero--gallery .hero__image,
+  .hero--about .hero__image,
+  .hero--contact .hero__image {
+    background-position: right center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 38%, rgba(0, 0, 0, 0.18) 48%, rgba(0, 0, 0, 0.66) 62%, #000 80%);
+    mask-image: linear-gradient(90deg, transparent 0%, transparent 38%, rgba(0, 0, 0, 0.18) 48%, rgba(0, 0, 0, 0.66) 62%, #000 80%);
+  }
+
+  .hero--home .hero__overlay,
+  .hero--services .hero__overlay,
+  .hero--faq .hero__overlay,
+  .hero--gallery .hero__overlay,
+  .hero--about .hero__overlay,
+  .hero--contact .hero__overlay {
+    background:
+      linear-gradient(90deg, rgba(17, 20, 23, 0.86) 0%, rgba(38, 42, 47, 0.66) 34%, rgba(88, 41, 40, 0.42) 52%, rgba(118, 26, 23, 0.24) 70%, rgba(118, 26, 23, 0) 100%),
+      linear-gradient(0deg, rgba(14, 17, 20, 0.22), rgba(14, 17, 20, 0));
+  }
+}
+
+@media (max-width: 680px) {
+  .hero--home,
+  .hero--services,
+  .hero--faq,
+  .hero--gallery,
+  .hero--about,
+  .hero--contact {
+    background: linear-gradient(180deg, #96312b 0%, #761a17 26%, #4f555b 58%, #202327 100%);
+  }
+
+  .hero--home .hero__image,
+  .hero--services .hero__image,
+  .hero--faq .hero__image,
+  .hero--gallery .hero__image,
+  .hero--about .hero__image,
+  .hero--contact .hero__image {
+    background-position: right top;
+    background-size: contain;
+    background-repeat: no-repeat;
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 42%, rgba(0, 0, 0, 0.6) 60%, rgba(0, 0, 0, 0.12) 76%, transparent 90%);
+    mask-image: linear-gradient(180deg, #000 0%, #000 42%, rgba(0, 0, 0, 0.6) 60%, rgba(0, 0, 0, 0.12) 76%, transparent 90%);
+  }
+
+  .hero--home .hero__overlay,
+  .hero--services .hero__overlay,
+  .hero--faq .hero__overlay,
+  .hero--gallery .hero__overlay,
+  .hero--about .hero__overlay,
+  .hero--contact .hero__overlay {
+    background:
+      linear-gradient(180deg, rgba(118, 26, 23, 0) 0%, rgba(118, 26, 23, 0.24) 26%, rgba(43, 47, 52, 0.54) 58%, rgba(18, 21, 24, 0.92) 78%),
+      linear-gradient(90deg, rgba(18, 21, 24, 0.56), rgba(105, 110, 115, 0.08));
+  }
+
+  .hero--home .button-row {
+    margin-top: 3.35rem;
+  }
+}

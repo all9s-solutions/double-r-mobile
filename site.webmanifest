@@ -1,0 +1,21 @@
+{
+  "name": "Double R Mobile Welding & Equipment Services, LLC",
+  "short_name": "Double R",
+  "description": "Reliable, fast, and affordable mobile welding, fabrication, cleanup, and small excavation services serving Mid-Missouri.",
+  "start_url": "index.html",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#a32621",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
