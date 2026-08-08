@@ -299,6 +299,11 @@ a:focus-visible {
   background: linear-gradient(90deg, #1d2024 0%, #4f555b 34%, #663231 56%, #761a17 74%, #9c302a 100%);
 }
 
+.hero--not-found {
+  min-height: 36rem;
+  background: linear-gradient(90deg, #1d2024 0%, #4f555b 34%, #663231 56%, #761a17 74%, #9c302a 100%);
+}
+
 .hero__image,
 .hero__overlay {
   position: absolute;
@@ -347,6 +352,12 @@ a:focus-visible {
   mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
 }
 
+.hero--not-found .hero__image {
+  background-image: url("../images/gallery/28-finished-metal-weld.jpg");
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+  mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+}
+
 .hero__overlay {
   background:
     linear-gradient(90deg, rgba(18, 21, 24, 0.86) 0%, rgba(37, 41, 45, 0.68) 32%, rgba(88, 41, 40, 0.46) 50%, rgba(118, 26, 23, 0.28) 68%, rgba(118, 26, 23, 0) 100%),
@@ -378,6 +389,12 @@ a:focus-visible {
 }
 
 .hero--contact .hero__overlay {
+  background:
+    linear-gradient(90deg, rgba(18, 21, 24, 0.9) 0%, rgba(37, 41, 45, 0.7) 34%, rgba(88, 41, 40, 0.46) 52%, rgba(118, 26, 23, 0.26) 70%, rgba(118, 26, 23, 0) 100%),
+    linear-gradient(0deg, rgba(14, 17, 20, 0.2), rgba(14, 17, 20, 0));
+}
+
+.hero--not-found .hero__overlay {
   background:
     linear-gradient(90deg, rgba(18, 21, 24, 0.9) 0%, rgba(37, 41, 45, 0.7) 34%, rgba(88, 41, 40, 0.46) 52%, rgba(118, 26, 23, 0.26) 70%, rgba(118, 26, 23, 0) 100%),
     linear-gradient(0deg, rgba(14, 17, 20, 0.2), rgba(14, 17, 20, 0));

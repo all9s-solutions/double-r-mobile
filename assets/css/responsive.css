@@ -298,7 +298,8 @@
 .hero--faq,
 .hero--gallery,
 .hero--about,
-.hero--contact {
+.hero--contact,
+.hero--not-found {
   background: linear-gradient(90deg, #1d2024 0%, #4f555b 34%, #663231 56%, #761a17 74%, #9c302a 100%);
 }
 
@@ -356,12 +357,22 @@
   mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
 }
 
+.hero--not-found .hero__image {
+  background-image: url("../images/gallery/28-finished-metal-weld.jpg");
+  background-position: right center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+  mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, rgba(0, 0, 0, 0.18) 50%, rgba(0, 0, 0, 0.62) 62%, #000 78%);
+}
+
 .hero--home .hero__overlay,
 .hero--services .hero__overlay,
 .hero--faq .hero__overlay,
 .hero--gallery .hero__overlay,
 .hero--about .hero__overlay,
-.hero--contact .hero__overlay {
+.hero--contact .hero__overlay,
+.hero--not-found .hero__overlay {
   background:
     linear-gradient(90deg, rgba(18, 21, 24, 0.86) 0%, rgba(37, 41, 45, 0.68) 32%, rgba(88, 41, 40, 0.46) 50%, rgba(118, 26, 23, 0.28) 68%, rgba(118, 26, 23, 0) 100%),
     linear-gradient(0deg, rgba(14, 17, 20, 0.18), rgba(14, 17, 20, 0));
@@ -373,7 +384,8 @@
   .hero--faq,
   .hero--gallery,
   .hero--about,
-  .hero--contact {
+  .hero--contact,
+  .hero--not-found {
     background: linear-gradient(90deg, #202327 0%, #4f555b 36%, #663231 56%, #761a17 74%, #96312b 100%);
   }
 
@@ -382,7 +394,8 @@
   .hero--faq .hero__image,
   .hero--gallery .hero__image,
   .hero--about .hero__image,
-  .hero--contact .hero__image {
+  .hero--contact .hero__image,
+  .hero--not-found .hero__image {
     background-position: right center;
     background-size: contain;
     background-repeat: no-repeat;
@@ -395,7 +408,8 @@
   .hero--faq .hero__overlay,
   .hero--gallery .hero__overlay,
   .hero--about .hero__overlay,
-  .hero--contact .hero__overlay {
+  .hero--contact .hero__overlay,
+  .hero--not-found .hero__overlay {
     background:
       linear-gradient(90deg, rgba(17, 20, 23, 0.86) 0%, rgba(38, 42, 47, 0.66) 34%, rgba(88, 41, 40, 0.42) 52%, rgba(118, 26, 23, 0.24) 70%, rgba(118, 26, 23, 0) 100%),
       linear-gradient(0deg, rgba(14, 17, 20, 0.22), rgba(14, 17, 20, 0));
@@ -408,7 +422,8 @@
   .hero--faq,
   .hero--gallery,
   .hero--about,
-  .hero--contact {
+  .hero--contact,
+  .hero--not-found {
     background: linear-gradient(180deg, #96312b 0%, #761a17 26%, #4f555b 58%, #202327 100%);
   }
 
@@ -417,7 +432,8 @@
   .hero--faq .hero__image,
   .hero--gallery .hero__image,
   .hero--about .hero__image,
-  .hero--contact .hero__image {
+  .hero--contact .hero__image,
+  .hero--not-found .hero__image {
     background-position: right top;
     background-size: contain;
     background-repeat: no-repeat;
@@ -430,7 +446,8 @@
   .hero--faq .hero__overlay,
   .hero--gallery .hero__overlay,
   .hero--about .hero__overlay,
-  .hero--contact .hero__overlay {
+  .hero--contact .hero__overlay,
+  .hero--not-found .hero__overlay {
     background:
       linear-gradient(180deg, rgba(118, 26, 23, 0) 0%, rgba(118, 26, 23, 0.24) 26%, rgba(43, 47, 52, 0.54) 58%, rgba(18, 21, 24, 0.92) 78%),
       linear-gradient(90deg, rgba(18, 21, 24, 0.56), rgba(105, 110, 115, 0.08));
